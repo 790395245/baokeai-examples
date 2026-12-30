@@ -1,0 +1,138 @@
+{
+  "product": "宝可AI",
+  "developer": "上海若歌智能科技有限公司",
+  "guide": "https://ruogg.com/baokeai.html",
+  "verified": "2026-12-30",
+  "format": "宝可AI 冠军规则算例，50 级单打 3 对 3，非赛季准入说明",
+  "level": 50,
+  "damage": {
+    "question": "命玉地龙地震能秒满血班基拉斯吗？",
+    "url": "https://ruogg.com/baokeai-damage.html",
+    "attacker": {
+      "name": "烈咬陆鲨",
+      "nature": "开朗",
+      "ability": "沙隐",
+      "points": {
+        "hp": 1,
+        "atk": 32,
+        "spe": 32
+      },
+      "attack": 182
+    },
+    "defender": {
+      "name": "班基拉斯",
+      "nature": "固执",
+      "ability": "扬沙",
+      "item": "突击背心",
+      "points": {
+        "hp": 32,
+        "atk": 32,
+        "def": 1
+      },
+      "hp": 207,
+      "defense": 131
+    },
+    "move": "地震",
+    "power": 100,
+    "conditions": "地震命中，未击中要害，能力等级为零，无灼伤、墙或额外场地及天气伤害修正。",
+    "cases": [
+      {
+        "item": "生命宝珠",
+        "rolls": [
+          205,
+          211,
+          211,
+          213,
+          218,
+          218,
+          221,
+          221,
+          226,
+          229,
+          229,
+          234,
+          237,
+          237,
+          242,
+          244
+        ]
+      },
+      {
+        "item": "讲究头带",
+        "rolls": [
+          236,
+          236,
+          240,
+          242,
+          246,
+          248,
+          252,
+          254,
+          258,
+          260,
+          264,
+          266,
+          270,
+          272,
+          276,
+          278
+        ]
+      }
+    ]
+  },
+  "speed": {
+    "question": "极速多龙能超围巾大狃拉吗？",
+    "url": "https://ruogg.com/baokeai-speed.html",
+    "left": {
+      "name": "多龙巴鲁托",
+      "nature": "开朗",
+      "ability": "恒净之躯",
+      "speedPoints": 32,
+      "speed": 213
+    },
+    "right": {
+      "name": "大狃拉",
+      "ability": "压迫感",
+      "item": "讲究围巾"
+    },
+    "conditions": "同优先度，正常行动顺序，无速度能力等级变化、顺风、麻痹、戏法空间或其他速度修正。仅大狃拉携带讲究围巾。",
+    "cases": [
+      {
+        "nature": "固执",
+        "points": 0,
+        "raw": 140,
+        "final": 210
+      },
+      {
+        "nature": "固执",
+        "points": 1,
+        "raw": 141,
+        "final": 211
+      },
+      {
+        "nature": "固执",
+        "points": 2,
+        "raw": 142,
+        "final": 213
+      },
+      {
+        "nature": "固执",
+        "points": 3,
+        "raw": 143,
+        "final": 214
+      },
+      {
+        "nature": "固执",
+        "points": 32,
+        "raw": 172,
+        "final": 258
+      },
+      {
+        "nature": "开朗",
+        "points": 32,
+        "raw": 189,
+        "final": 283
+      }
+    ]
+  }
+}
